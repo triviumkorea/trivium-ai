@@ -378,7 +378,7 @@ body:not(.locked) .lock-gate{display:none}
 /* ===== 프로젝트별 좌측 목록 + 우측 상세 ===== */
 .board-layout{display:grid; grid-template-columns:minmax(0,1fr); gap:12px; align-items:start}
 @media (min-width:920px){
-  .board-layout{grid-template-columns:250px minmax(0,1fr); gap:16px}
+  .board-layout{grid-template-columns:270px minmax(0,1fr); gap:16px}
 }
 .proj-side{background:var(--card); border-radius:20px; padding:12px; min-width:0}
 .proj-side-head{display:flex; align-items:baseline; justify-content:space-between; gap:8px; padding:4px 6px 8px}
@@ -1752,7 +1752,7 @@ body:not(.locked) .lock-gate{display:none}
           '<div class="proj-group-head st-' + cls +'" aria-hidden="true"><i></i>' + esc(ST[k].label) + '<b>' + arr.length + '</b></div>' +
           arr.map(function(p){
             var pr = projectProgress(p);
-            return '<button class="proj-item st-' + cls + '" type="button" role="option" aria-selected="' + (p.id === state.project ? 'true' : 'false') + '" data-pid="' + esc(p.id) + '">' +
+            return '<button class="proj-item st-' + cls + '" type="button" role="option" title="' + esc(p.name) + '" aria-selected="' + (p.id === state.project ? 'true' : 'false') + '" data-pid="' + esc(p.id) + '">' +
               '<span class="pi-dot" aria-hidden="true"></span>' +
               '<span class="pi-body"><span class="pi-name">' + esc(p.name) + (p.custom ? ' <span class="pi-new">새</span>' : '') + '</span>' +
               '<span class="pi-meta"><span class="pi-state">' + esc(ST[k].label) + '</span></span></span>' +
