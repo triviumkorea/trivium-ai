@@ -11,6 +11,11 @@
   --key:#000000; --on-key:#FFFFFF;
   --green:#177A46; --amber:#8A5300; --red:#B3261E;
   --green-bg:rgba(23,122,70,.10); --amber-bg:rgba(138,83,0,.10); --red-bg:rgba(179,38,30,.10);
+  --green-bd:rgba(23,122,70,.32); --red-bd:rgba(179,38,30,.34);
+  /* 상태 3색 — 진행 중(파랑) · 예약 진행 중(보라) · 완료(그린) */
+  --run:#2551E0; --run-bg:rgba(37,81,224,.09); --run-bd:rgba(37,81,224,.30);
+  --sched:#7A3BE0; --sched-bg:rgba(122,59,224,.10); --sched-bd:rgba(122,59,224,.32);
+  --on-st:#FFFFFF;
   --shadow:0 8px 28px rgb(0 0 0 / .14);
 }
 @media (prefers-color-scheme: dark){
@@ -20,6 +25,10 @@
     --key:#F4F5F7; --on-key:#111214;
     --green:#6EDB9A; --amber:#F2B25C; --red:#FF8A80;
     --green-bg:rgba(110,219,154,.14); --amber-bg:rgba(242,178,92,.14); --red-bg:rgba(255,138,128,.14);
+    --green-bd:rgba(110,219,154,.42); --red-bd:rgba(255,138,128,.42);
+    --run:#8FB2FF; --run-bg:rgba(96,140,255,.16); --run-bd:rgba(143,178,255,.42);
+    --sched:#C3A5FF; --sched-bg:rgba(160,118,255,.17); --sched-bd:rgba(195,165,255,.45);
+    --on-st:#101114;
   }
 }
 *{box-sizing:border-box}
@@ -64,7 +73,8 @@ p.section-sub{margin:0 0 12px; font-size:13px; color:var(--quiet)}
 .tag{display:inline-flex; align-items:center; gap:6px; font-size:12px; font-weight:600; padding:3px 9px; border-radius:999px; background:var(--fill); white-space:nowrap}
 .tag .dot{width:8px; height:8px; border-radius:50%; background:var(--faint); flex:none}
 .tag.ok{background:var(--green-bg)} .tag.ok .dot{background:var(--green)}
-.tag.run{background:var(--amber-bg)} .tag.run .dot{background:var(--amber)}
+.tag.sched{background:var(--sched-bg)} .tag.sched .dot{background:var(--sched)}
+.tag.run{background:var(--run-bg)} .tag.run .dot{background:var(--run)}
 .tag.wait{color:var(--quiet)} .tag.wait .dot{background:var(--faint)}
 .tag.stop{background:var(--red-bg)} .tag.stop .dot{background:var(--red)}
 .bar{height:8px; border-radius:999px; background:var(--fill); overflow:hidden}
@@ -376,11 +386,11 @@ body:not(.locked) .lock-gate{display:none}
 .proj-side-head span{font-size:11.5px; color:var(--quiet); font-weight:600}
 .proj-toggle{display:flex; width:100%; min-height:46px; align-items:center; gap:8px; border:0; border-radius:14px; background:var(--fill); padding:0 12px; text-align:left; font-size:14px; font-weight:700; color:var(--text)}
 .proj-toggle .pi-dot{width:8px; height:8px; border-radius:50%; background:var(--faint); flex:none}
-.proj-toggle .pi-dot.ok{background:var(--green)} .proj-toggle .pi-dot.run{background:var(--amber)} .proj-toggle .pi-dot.wait{background:var(--faint)} .proj-toggle .pi-dot.stop{background:var(--red)}
+.proj-toggle .pi-dot.ok{background:var(--green)} .proj-toggle .pi-dot.sched{background:var(--sched)} .proj-toggle .pi-dot.run{background:var(--run)} .proj-toggle .pi-dot.wait{background:var(--faint)} .proj-toggle .pi-dot.stop{background:var(--red)}
 .proj-toggle-name{flex:1 1 auto; min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
 .proj-toggle-chev{width:18px; height:18px; flex:none; color:var(--quiet); transition:transform .15s ease}
 .proj-side.open .proj-toggle-chev{transform:rotate(180deg)}
-.proj-list{display:none; flex-direction:column; gap:2px; margin-top:6px}
+.proj-list{display:none; flex-direction:column; gap:10px; margin-top:6px}
 .proj-side.open .proj-list{display:flex}
 @media (min-width:920px){
   .proj-side{position:sticky; top:74px; max-height:calc(100vh - 92px); overflow:auto; scrollbar-width:thin}
@@ -388,19 +398,34 @@ body:not(.locked) .lock-gate{display:none}
   .proj-list{display:flex; margin-top:2px}
   .proj-side-note{display:block}
 }
-.proj-item{display:flex; width:100%; align-items:center; gap:9px; min-height:52px; border:0; border-radius:14px; background:transparent; padding:8px 9px; text-align:left; transition:background .12s ease, transform .12s ease}
+/* ===== 상태별 섹션 헤더 (진행 중 · 예약 진행 중 · 완료) ===== */
+.proj-group{display:flex; flex-direction:column; gap:5px}
+.proj-group-head{display:flex; align-items:center; gap:6px; padding:2px 6px 3px; font-size:11px; font-weight:800; letter-spacing:-.01em; color:var(--quiet)}
+.proj-group-head i{width:7px; height:7px; border-radius:50%; flex:none; background:var(--faint)}
+.proj-group-head b{margin-left:auto; font-size:10.5px; font-weight:800; background:var(--fill); border-radius:999px; padding:1px 6px}
+.proj-group-head.st-run i{background:var(--run)} .proj-group-head.st-run{color:var(--run)}
+.proj-group-head.st-sched i{background:var(--sched)} .proj-group-head.st-sched{color:var(--sched)}
+.proj-group-head.st-ok i{background:var(--green)} .proj-group-head.st-ok{color:var(--green)}
+/* 프로젝트 박스 자체를 상태 색(배경 틴트 + 테두리 + 왼쪽 띠)으로 구분 */
+.proj-item{position:relative; display:flex; width:100%; align-items:center; gap:9px; min-height:52px; border:1px solid var(--stbd); border-radius:14px; background:var(--stbg); padding:8px 9px 8px 12px; text-align:left; transition:background .12s ease, border-color .12s ease, transform .12s ease}
+.proj-item::before{content:''; position:absolute; left:0; top:9px; bottom:9px; width:3px; border-radius:0 3px 3px 0; background:var(--stc)}
+.proj-item.st-run{--stc:var(--run); --stbg:var(--run-bg); --stbd:var(--run-bd)}
+.proj-item.st-sched{--stc:var(--sched); --stbg:var(--sched-bg); --stbd:var(--sched-bd)}
+.proj-item.st-ok{--stc:var(--green); --stbg:var(--green-bg); --stbd:var(--green-bd)}
+.proj-item.st-wait{--stc:var(--faint); --stbg:var(--fill); --stbd:transparent}
+.proj-item.st-stop{--stc:var(--red); --stbg:var(--red-bg); --stbd:var(--red-bd)}
 .proj-item:active{transform:scale(.985)}
-.proj-item:hover{background:var(--fill)}
-.proj-item[aria-selected="true"]{background:var(--key); color:var(--on-key)}
+.proj-item:hover{border-color:var(--stc)}
+.proj-item[aria-selected="true"]{background:var(--key); color:var(--on-key); border-color:var(--stc); box-shadow:0 0 0 2px var(--stbg)}
 .proj-item[aria-selected="true"]:hover{background:var(--key)}
-.proj-item .pi-dot{width:8px; height:8px; border-radius:50%; background:var(--faint); flex:none}
-.proj-item .pi-dot.ok{background:var(--green)} .proj-item .pi-dot.run{background:var(--amber)} .proj-item .pi-dot.wait{background:var(--faint)} .proj-item .pi-dot.stop{background:var(--red)}
-.proj-item[aria-selected="true"] .pi-dot{box-shadow:0 0 0 3px rgb(255 255 255 / .22)}
-.proj-item .pi-body{flex:1 1 auto; min-width:0; display:flex; flex-direction:column; gap:1px}
+.proj-item[aria-selected="true"]::before{width:4px}
+.proj-item .pi-dot{width:8px; height:8px; border-radius:50%; background:var(--stc); flex:none}
+.proj-item[aria-selected="true"] .pi-dot{box-shadow:0 0 0 3px var(--stbd)}
+.proj-item .pi-body{flex:1 1 auto; min-width:0; display:flex; flex-direction:column; gap:2px}
 .proj-item .pi-name{font-size:13.5px; font-weight:700; letter-spacing:-.01em; overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
-.proj-item .pi-meta{font-size:11px; color:var(--quiet); font-weight:600; overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
-.proj-item[aria-selected="true"] .pi-meta{color:var(--on-key); opacity:.72}
-.proj-item .pi-pct{font-size:12px; font-weight:800; color:var(--quiet); flex:none}
+.proj-item .pi-meta{display:flex; align-items:center; gap:4px; min-width:0}
+.proj-item .pi-state{display:inline-block; font-size:10.5px; font-weight:800; letter-spacing:-.01em; border-radius:999px; padding:1px 7px; background:var(--stc); color:var(--on-st); white-space:nowrap}
+.proj-item .pi-pct{font-size:12px; font-weight:800; color:var(--stc); flex:none}
 .proj-item[aria-selected="true"] .pi-pct{color:var(--on-key)}
 .proj-item .pi-new{display:inline-block; font-size:9.5px; font-weight:800; background:var(--amber-bg); color:var(--amber); border-radius:999px; padding:1px 5px; vertical-align:1px}
 .proj-item[aria-selected="true"] .pi-new{background:rgb(255 255 255 / .2); color:var(--on-key)}
@@ -896,7 +921,7 @@ body:not(.locked) .lock-gate{display:none}
           <svg class="proj-toggle-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </button>
         <div class="proj-list" id="projList" role="listbox" aria-label="프로젝트 선택"></div>
-        <p class="proj-side-note">새 프로젝트는 명령창의 「프로젝트명」에 적으면 이 목록에 추가됩니다.</p>
+        <p class="proj-side-note">새 프로젝트는 명령창의 「프로젝트명」에 적으면 진행 중(파랑)으로 이 목록 맨 위에 추가됩니다.</p>
       </aside>
       <div class="proj-main">
     <article class="card" id="overview" aria-live="polite"></article>
@@ -1108,11 +1133,13 @@ body:not(.locked) .lock-gate{display:none}
   function clamp(n){ n = Number(n); if(!isFinite(n)) return 0; return Math.max(0, Math.min(100, Math.round(n))); }
 
   var ST = {
-    ok:  {label:'완료',    cls:'ok'},
-    run: {label:'진행 중', cls:'run'},
-    wait:{label:'대기',    cls:'wait'},
-    hold:{label:'보류',    cls:'stop'}
+    run:  {label:'진행 중',    cls:'run'},
+    sched:{label:'예약 진행 중', cls:'sched'},
+    ok:   {label:'완료',      cls:'ok'},
+    wait: {label:'대기',      cls:'wait'},
+    hold: {label:'보류',      cls:'stop'}
   };
+  var PROJ_GROUP_ORDER = ['run','sched','ok','wait','hold'];
   var ROSTER = ['pickle','chatgpt','claude','manus','genspark','moduai','lovable','suno','fish','eleven','muse'];
   var NAMES = {
     pickle:'피클(팀장)', chatgpt:'ChatGPT', claude:'클로드', manus:'마누스', genspark:'젠스파크',
@@ -1163,8 +1190,26 @@ body:not(.locked) .lock-gate{display:none}
       }
     },
     {
-      id:'influential', name:'인플루엔셜 마인드 32편', short:'인플루엔셜 32편',
-      st:'run', p:96,
+      id:'worship-praise', name:'도서관교회 주일 찬양 플레이어 · 메뉴 개편', short:'주일 찬양·메뉴',
+      st:'run', p:72,
+      when:'2026-12-18 12:20 기준 · 찬양 플레이어 라이브 게시(12:04 완료) → 재생 유지·큰 화면 보기·설교 전후 배치와 교회 소개 메뉴 개편을 라이브에 반영 중',
+      facts:[['1차','찬송 645장·복음성가 34곡 연결 · 12/20 예약 설교에서 재생 확인'],['남은 일','스크롤해도 재생 유지 · 큰 화면 보기 · 설교 전 2곡/후 1곡 배치 · 교회 소개 3단 메뉴']],
+      lead:'목사님이 이 채팅방에서 지시하신 도서관교회 주일 예배 화면 개편입니다. 「함께 부르는 찬양」을 성경 교향곡처럼 제목과 함께 바로 재생되는 유튜브 플레이어로 바꾸고, 각 플레이어 박스 오른쪽 아래에 「도서관 교회 찬양」 타이틀을 붙여 12월 18일 12시 4분 라이브에서 실제 재생까지 확인했습니다. 이어서 스크롤해도 소리가 끊기지 않게 하고 큰 화면으로 보기, 설교 전 2곡·설교 후 1곡 배치를 더하는 중이며, 「교회 소개」를 (원주) 도서관 교회 소개 · (온라인) 모두의 도서관 교회 · 담임 목사 세 갈래로 정리하는 일도 함께 반영 중입니다.',
+      a:{
+        pickle:{role:'요구 정리 · 라이브 검증', p:80, st:'run',
+          why:'찬양 목록·영상 연결·표시 위치를 정하고 라이브 화면에서 재생까지 직접 확인하며 진행합니다.',
+          done:['「함께 부르는 찬양」을 재생되는 플레이어 카드로 바꾸는 설계','찬송 645장·복음성가 34곡 연결, 12/20 예약 설교에서 재생 확인','교회 소개 3단 메뉴·안쪽 가로 소메뉴 숨김 지시 정리'],
+          left:['스크롤·옆 클릭해도 재생 유지','찬양 큰 화면 보기','설교 전 2곡·설교 후 1곡 배치','교회 소개 메뉴 개편 라이브 검수'], cost:'0원(러버블 월간 크레딧 112에서 소량)'},
+        lovable:{role:'러버블 반영 · 사이트 게시', p:70, st:'run',
+          why:'주일 예배 화면과 메뉴는 librarychurch.kr 러버블 프로젝트에서 고쳐 게시합니다.',
+          done:['찬양 플레이어·「도서관 교회 찬양」 박스 타이틀 라이브 게시','church.js·church-boot.js 캐시 주소 praise1 갱신'],
+          left:['재생 유지·확대 보기·전후 배치 반영','교회 소개 메뉴 3단 개편 게시'], cost:'월간 크레딧 112 중 최소 사용'},
+        claude:{role:'메뉴 이름·문구 검수(후보)', p:0, st:'wait', why:'메뉴 이름 표기와 안내 문구를 마지막에 다듬을 후보입니다.', done:[], left:[], cost:'Pro 사용량 내'}
+      }
+    },
+    {
+      id:'influential', name:'인플루엔셜 마인드 32편 · 매일 저녁 7시 예약', short:'인플루엔셜 32편',
+      st:'sched', p:96,
       when:'매일 19:00 게시 · 12/18 기준 9/32편 공개(선공개 2 + 01~07) · 08~30번 예약 완료',
       facts:[['속도','하루 1편 · 19:00 정각 게시'],['남은 일','유튜브 썸네일 교체(고급 기능 정지) · 중요 댓글 답글']],
       lead:'32편 대본·녹음 편집·썸네일·예약을 모두 마치고 매일 저녁 7시 4개 채널로 내보내는 중입니다. 12월 18일 08번까지 9편이 나갔고 30번은 2027-01-13까지 예약돼 있습니다. 남은 일은 유튜브 고급 기능 정지로 멈춘 32편 썸네일 교체입니다.',
@@ -1190,6 +1235,34 @@ body:not(.locked) .lock-gate{display:none}
         fish:{role:'이번 단계 미투입', p:0, st:'wait', why:'목사님이 직접 녹음한 목소리를 씁니다.', done:[], left:[], cost:'—'},
         eleven:{role:'이번 단계 미투입', p:0, st:'wait', why:'이번 편은 직접 녹음입니다.', done:[], left:[], cost:'—'},
         muse:{role:'주간 무료 한도 예비', p:0, st:'wait', why:'주간 무료 한도만큼만 예비로 둡니다.', done:[], left:[], cost:'무료 주간 한도'}
+      }
+    },
+    {
+      id:'morning-routine', name:'매일 아침 루틴 · 세상의 모든 지식들 · AI 레이더', short:'매일 아침 루틴',
+      st:'sched', p:100,
+      when:'매일 06:10 모닝콜 · 08:00 세상의 모든 지식들 · 08:15 AI 레이더 · 08:30 공공기관 소식 · 오늘 네 건 모두 발행 완료',
+      facts:[['오늘','06:10 모닝콜 → 08:00 지식들 → 08:15 AI 레이더 → 08:30 공공기관 순서로 발행'],['축적','198개 채널 수집 · 편집국 90편 적재 · AI 레이더 매일 갱신']],
+      lead:'매일 아침 네 가지를 정해진 시각에 자동으로 내보내는 루틴입니다. 06:10 모닝콜로 하루를 열고, 08:00 「세상의 모든 지식들」 KDC 000~900 지식 리포트, 08:15 「AI 레이더」 비교판, 08:30 공공기관 맞춤 소식이 차례로 나갑니다. 12월 18일 분도 네 건 모두 발행됐고, 내일 06:10에 다시 시작됩니다.',
+      a:{
+        pickle:{role:'수집 · 작성 · 발행', p:100, st:'sched',
+          why:'네 가지를 각각 정해진 시각에 맞춰 매일 같은 형식으로 내보냅니다.',
+          done:['12/18 06:10 모닝콜 · 08:00 지식들 · 08:15 AI 레이더 · 08:30 공공기관 발행','피드 136곳·지메일·원문 대조로 원고 작성'],
+          left:[], cost:'0원'},
+        chatgpt:{role:'심층 조사 보조(후보)', p:0, st:'wait', why:'주제별 Deep Research가 필요할 때만 씁니다.', done:[], left:[], cost:'Pro 100 내'}
+      }
+    },
+    {
+      id:'anchor-column', name:'앵커 예약칼럼 · 월수금 11:45 자동 다듬기', short:'앵커 예약칼럼',
+      st:'sched', p:100,
+      when:'월·수·금 11:45 자동 · 12/18 11:48에 12/21(월)분 완료(1,408→1,419자) · 다음은 12/21 11:45 → 12/23(수)분',
+      facts:[['완료','12/21(월) 09:00 「기록은 권력의 유물에서 영혼의 지도가 된다.」 1,408→1,419자 7문단'],['다음','12/21(월) 11:45 → 12/23(수) 09:00분'],['경계','정해진 시각에 한 번만 · 목사님이 직접 고친 글은 건드리지 않음']],
+      lead:'anchor.pe.kr 아틀라스에 2027년 12월까지 예약된 「장대은의 질문들」 칼럼을 매주 월·수·금 11:45에 하나씩 다듬는 자동 작업입니다. 금요일은 다음 주 월요일, 월요일은 수요일, 수요일은 금요일 칼럼을 맡습니다. 12월 18일 11:48에 12/21(월)분을 1,408자에서 1,419자 일곱 문단으로 마쳤고, 다음 차례는 12/21(월) 11:45의 12/23(수)분입니다.',
+      a:{
+        pickle:{role:'리프레이징 · 저장', p:100, st:'sched',
+          why:'예약된 칼럼 첫 번째 글을 에세이체로 다듬어 저장하고 처리 이력에 남깁니다.',
+          done:['12/18 11:48 12/21(월)분 완료(1,408→1,419자, 7문단)','12/16 11:53 12/18(금)분 완료(1,291→1,337자, 7문단)'],
+          left:['12/21 11:45 12/23(수)분'], cost:'러버블 크레딧 0'},
+        claude:{role:'문장 다듬기 보조(후보)', p:0, st:'wait', why:'긴 에세이 문장을 다듬을 때만 씁니다.', done:[], left:[], cost:'Pro 사용량 내'}
       }
     },
     {
@@ -1270,7 +1343,7 @@ body:not(.locked) .lock-gate{display:none}
       }
     },
     {
-      id:'sites', name:'OWB · NORTHBANK · 윤혜준 사이트', short:'맡은 사이트 3곳',
+      id:'sites', name:'OWB · NORTHBANK · 윤혜준 포트폴리오', short:'맡은 사이트 3곳',
       st:'ok', p:100,
       when:'완료 · 12/11 공개 · 세 사이트 모두 라이브',
       facts:[['원칙','ChatGPT로 설계·코드 완성 → 러버블 1회 업로드'],['비용','사이트별 0~7.6크레딧']],
@@ -1360,6 +1433,9 @@ body:not(.locked) .lock-gate{display:none}
     'bible80':[['분절·표기 변환',100],['음성 합성',100],['조립·업로드',100],['실재생 검증',100]],
     'symphony':[['코너 신설',100],['저작권 표기',100],['80일 음원 연결',100],['탭 정리·게시',100]],
     'journal':[['198채널 수집',100],['편집국 적재',100],['시험판 1호',100],['2호 발행 방식',20],['창간호 일정',10]],
+    'worship-praise':[['찬양 플레이어 1차',100],['재생 유지·확대',35],['설교 전후 배치',20],['교회 소개 메뉴',30],['라이브 검수',10]],
+    'morning-routine':[['06:10 모닝콜',100],['08:00 세상의 모든 지식들',100],['08:15 AI 레이더',100],['08:30 공공기관 소식',100]],
+    'anchor-column':[['12/18(금)분',100],['12/21(월)분',100],['12/23(수)분',0]],
     'sites':[['OWB 9판',100],['NORTHBANK',100],['윤혜준 아카이브',100],['검수·배포',100]]
   };
   PROJECTS.forEach(function(p){ if(!p.steps) p.steps = PROJECT_STEPS[p.id] || []; });
@@ -1662,14 +1738,26 @@ body:not(.locked) .lock-gate{display:none}
     var cur = currentProject();
     if(projCountEl) projCountEl.textContent = list.length + '개';
     if(projListEl){
-      projListEl.innerHTML = list.map(function(p){
-        var st = projectStatus(p), pr = projectProgress(p);
-        var stLabel = (ST[st] || ST.wait).label;
-        return '<button class="proj-item" type="button" role="option" aria-selected="' + (p.id === state.project ? 'true' : 'false') + '" data-pid="' + esc(p.id) + '">' +
-          '<span class="pi-dot ' + (ST[st] ? ST[st].cls : 'wait') + '" aria-hidden="true"></span>' +
-          '<span class="pi-body"><span class="pi-name">' + esc(p.name) + (p.custom ? ' <span class="pi-new">새</span>' : '') + '</span>' +
-          '<span class="pi-meta">' + esc(stLabel) + ' · ' + pr + '%</span></span>' +
-          '<span class="pi-pct">' + pr + '%</span></button>';
+      var groups = {};
+      list.forEach(function(p){
+        var st = projectStatus(p);
+        if(!ST[st]) st = 'wait';
+        (groups[st] = groups[st] || []).push(p);
+      });
+      // 진행 중 그룹에서는 명령창으로 새로 만든 프로젝트가 맨 위에 온다
+      if(groups.run) groups.run.sort(function(a, b){ return (b.custom ? 1 : 0) - (a.custom ? 1 : 0); });
+      projListEl.innerHTML = PROJ_GROUP_ORDER.filter(function(k){ return groups[k] && groups[k].length; }).map(function(k){
+        var cls = ST[k].cls, arr = groups[k];
+        return '<div class="proj-group" role="group" aria-label="' + esc(ST[k].label) + ' ' + arr.length + '개">' +
+          '<div class="proj-group-head st-' + cls +'" aria-hidden="true"><i></i>' + esc(ST[k].label) + '<b>' + arr.length + '</b></div>' +
+          arr.map(function(p){
+            var pr = projectProgress(p);
+            return '<button class="proj-item st-' + cls + '" type="button" role="option" aria-selected="' + (p.id === state.project ? 'true' : 'false') + '" data-pid="' + esc(p.id) + '">' +
+              '<span class="pi-dot" aria-hidden="true"></span>' +
+              '<span class="pi-body"><span class="pi-name">' + esc(p.name) + (p.custom ? ' <span class="pi-new">새</span>' : '') + '</span>' +
+              '<span class="pi-meta"><span class="pi-state">' + esc(ST[k].label) + '</span></span></span>' +
+              '<span class="pi-pct">' + pr + '%</span></button>';
+          }).join('') + '</div>';
       }).join('');
       Array.prototype.forEach.call(projListEl.querySelectorAll('.proj-item'), function(b){
         b.addEventListener('click', function(){
