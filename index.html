@@ -46,6 +46,9 @@ button{font:inherit; color:inherit; cursor:pointer}
 .tabs button{flex:1 1 0; min-height:44px; border:0; background:transparent; border-radius:999px; font-weight:700; font-size:14px; color:var(--quiet); padding:0 12px; transition:transform .12s ease-out}
 .tabs button[aria-selected="true"]{background:var(--key); color:var(--on-key)}
 .tabs button:active{transform:scale(.97)}
+@media (max-width:480px){
+  .tabs button{font-size:13px; padding:0 6px; white-space:nowrap}
+}
 @media (min-width:760px){
   .top-inner{flex-wrap:nowrap}
   .tabs{width:auto}
@@ -82,6 +85,7 @@ p.section-sub{margin:0 0 12px; font-size:13px; color:var(--quiet)}
 @media (min-width:760px){ .chips{flex-wrap:wrap; overflow:visible} }
 
 .ov-head{display:flex; justify-content:space-between; align-items:flex-start; gap:16px}
+.ov-head > div:first-child{min-width:0}
 .ov-head h2{font-size:21px; font-weight:800; letter-spacing:-.02em; margin:8px 0 6px; line-height:1.3; text-wrap:balance}
 .ov-speed{margin:0; font-size:13.5px; color:var(--quiet)}
 .ov-figure{text-align:right; flex:none}
@@ -121,6 +125,7 @@ p.section-sub{margin:0 0 12px; font-size:13px; color:var(--quiet)}
 .check-mark{display:inline-flex; align-items:center; gap:3px; color:var(--green); font-weight:700}
 .check-mark .glyph{width:14px; height:14px}
 .keys-note{margin:16px 2px 0; font-size:12px; color:var(--quiet); line-height:1.6}
+.keys-note code{word-break:break-all}
 
 /* sheet */
 .backdrop{position:fixed; inset:0; background:rgb(0 0 0 / .42); z-index:40; animation:fade .15s ease-out}
@@ -952,7 +957,7 @@ p.section-sub{margin:0 0 12px; font-size:13px; color:var(--quiet)}
       '<p class="wf-purpose">' + esc(w.purpose) + '</p>' +
       '<div class="wf-meta"><span class="pill"><b>태그</b> ' + esc(w.tag) + '</span><span class="pill"><b>예상 비용·시간</b> ' + esc(w.cost) + '</span></div>' +
       '<div class="wf-cols">' +
-        '<div class="wf-col fill"><h4>목사님이 정하는 것<small>눌러서 확인 표시</small></h4>' + pastorHtml + '</div>' +
+        '<div class="wf-col fill"><h4>목사님이 정하는 것 <small>눌러서 확인 표시</small></h4>' + pastorHtml + '</div>' +
         '<div class="wf-col fill"><h4>팀장(피클)이 하는 것</h4><ul class="wf-list">' + leadHtml + '</ul></div>' +
         '<div class="wf-col fill"><h4>AI별 분담</h4><div class="wf-ai">' + aiHtml + '</div></div>' +
       '</div>' +
