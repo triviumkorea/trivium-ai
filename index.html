@@ -997,7 +997,7 @@ details[open].man > summary{border-bottom:1px solid var(--fill)}
   <div class="top-inner">
     <div class="brand">
       <h1>트리비움 AI</h1>
-      <p>마스터 플랜 실측 관제판 · 2026.12.23 13:26 KST 실측</p>
+      <p>마스터 플랜 실측 관제판 · 2026.12.23 15:45 KST · Phase 0 완주</p>
     </div>
     <div class="tabs" role="tablist" aria-label="화면 전환">
       <button role="tab" id="tab-home" aria-selected="true" aria-controls="view-home" data-view="home">홈</button>
@@ -1161,15 +1161,15 @@ details[open].man > summary{border-bottom:1px solid var(--fill)}
   </button>
   <button type="button" class="hcard" data-go="plan">
     <span class="h-l">마스터 플랜 M-01~M-36 <span aria-hidden="true">→</span></span>
-    <span class="h-v">3<small> / 36 완료</small></span>
-    <span class="h-s">진행률 <b>8.3%</b> · 후속 완료 1 (M-02 Cloud 일시중지) · 대기 32</span>
-    <span class="bar"><i style="width:8.3%"></i></span>
+    <span class="h-v">8<small> / 36 완료</small></span>
+    <span class="h-s">진행률 <b>22.2%</b> · 승인 대기 3 (M-06~08) · 12/29 대기 1 (M-12) · Phase 0 8/12</span>
+    <span class="bar"><i style="width:22.2%"></i></span>
   </button>
   <button type="button" class="hcard" data-go="manuals">
     <span class="h-l">업무 매뉴얼 25 <span aria-hidden="true">→</span></span>
-    <span class="h-v">25<small> 설계 완료</small></span>
-    <span class="h-s">인터뷰 대기 25 · 정식 등록 0 · 3개 묶음</span>
-    <span class="bar"><i style="width:0%"></i></span>
+    <span class="h-v">25<small> 등록부 등재</small></span>
+    <span class="h-s">즉시 가동 <b>13</b> · 인터뷰 대기 12 · 정식 등록 0 · 초안 v0.1</span>
+    <span class="bar"><i style="width:52%"></i></span>
   </button>
   <button type="button" class="hcard" data-go="alerts">
     <span class="h-l">승인 · 경고함 <span aria-hidden="true">→</span></span>
@@ -1256,17 +1256,17 @@ details[open].man > summary{border-bottom:1px solid var(--fill)}
   <div class="plan-summary">
     <div class="ps-main">
       <span class="ps-l">전체 완료</span>
-      <div class="ps-v">3<small> / 36</small></div>
-      <span class="ps-s">진행률 <b>8.3%</b> · 완료 3 · 후속 완료 1 (M-02 Cloud 일시중지) · 대기 32</span>
+      <div class="ps-v">8<small> / 36</small></div>
+      <span class="ps-s">진행률 <b>22.2%</b> · 완료 8 · 승인 대기 3 (M-06~M-08 인터뷰) · 12/29 갱신 대기 1 (M-12) · 대기 24 · Phase 0 8/12</span>
     </div>
-    <div class="ps-bar"><div class="bar lg"><i style="width:8.3%"></i></div></div>
+    <div class="ps-bar"><div class="bar lg"><i style="width:22.2%"></i></div></div>
   </div>
 
   <div class="phase-grid">
   <div class="phase">
-    <div class="phase-top"><h3>Phase 0 · 즉시 정리</h3><span class="pct">25.0%</span></div>
-    <p class="ph-meta">M-01 ~ M-12 · 12개 · 완료 3 · 0크레딧 · 첫 1주 (12/28까지 결정표 · 29일 갱신 후 확인)</p>
-    <div class="bar lg done"><i style="width:25.0%"></i></div>
+    <div class="phase-top"><h3>Phase 0 · 즉시 정리</h3><span class="pct">66.7%</span></div>
+    <p class="ph-meta">M-01 ~ M-12 · 12개 · 완료 8 ·승인 대기 3 · 갱신 대기 1 · 0크레딧 · 첫 1주 (12/28까지 결정표 · 29일 갱신 후 확인)</p>
+    <div class="bar lg done"><i style="width:66.7%"></i></div>
     <p class="ph-dod"><b>완료 판정</b> 10개 단위·5채널 대장 · 비용·예약 예외표 · 승인 매뉴얼 1개 이상 · 라이브 변경 0건 · 변경 가용액 판정</p>
   </div>
   <div class="phase">
@@ -1290,7 +1290,7 @@ details[open].man > summary{border-bottom:1px solid var(--fill)}
   </div>
 
   <div class="filter-row" role="group" aria-label="Phase 필터">
-    <button type="button" class="fchip" data-phase="all" aria-pressed="true">전체 36</button><button type="button" class="fchip" data-phase="0" aria-pressed="false">Phase 0 · 3/12</button><button type="button" class="fchip" data-phase="1" aria-pressed="false">Phase 1 · 0/8</button><button type="button" class="fchip" data-phase="2" aria-pressed="false">Phase 2 · 0/9</button><button type="button" class="fchip" data-phase="3" aria-pressed="false">Phase 3 · 0/7</button>
+    <button type="button" class="fchip" data-phase="all" aria-pressed="true">전체 36</button><button type="button" class="fchip" data-phase="0" aria-pressed="false">Phase 0 · 8/12</button><button type="button" class="fchip" data-phase="1" aria-pressed="false">Phase 1 · 0/8</button><button type="button" class="fchip" data-phase="2" aria-pressed="false">Phase 2 · 0/9</button><button type="button" class="fchip" data-phase="3" aria-pressed="false">Phase 3 · 0/7</button>
   </div>
   <div class="m-list" id="mList">
 <details class="m-item" data-phase="0" data-state="done" id="m-01">
@@ -1353,11 +1353,11 @@ details[open].man > summary{border-bottom:1px solid var(--fill)}
     <p class="m-out"><b>산출</b> <code>private-runs/20261223-M01-M03-audit/M-03/assets.csv</code> (관리 단위 10 + 채널 5) · <code>clients.csv</code> (위탁 4) · 비밀값 0건</p>
   </div>
 </details>
-<details class="m-item" data-phase="0" data-state="wait" id="m-04">
+<details class="m-item" data-phase="0" data-state="done" id="m-04">
   <summary>
     <span class="m-id">M-04</span>
     <span class="m-title">예약 원본 대조</span>
-    <span class="m-chips"><span class="tag wait"><span class="dot"></span>대기</span><span class="tag cap">0크레딧</span></span>
+    <span class="m-chips"><span class="tag ok"><span class="dot"></span>완료</span><span class="tag cap">0크레딧</span></span>
     <span class="m-time">45~90분</span>
   </summary>
   <div class="m-body">
@@ -1370,14 +1370,14 @@ details[open].man > summary{border-bottom:1px solid var(--fill)}
       <div><b>완료 기준</b><span>① <code>slots.csv</code>에 대상 날짜·원본 ID  ② <code>exceptions.csv</code>에 누락·중복·승인 예외 구분  ③ 활성 예약기 수와 KST 시각  ④ 실제 내보내기 건수와 기준 수량 차이</span></div>
       <div><b>조건</b><span>선행 M-03 · 예상 45~90분 · 승인 없음 · 상한 0크레딧 (일정 대조)</span></div>
     </div>
-    
+    <p class="m-out"><b>산출</b> <code>private-runs/20261223-M04-M12-phase0-완주/M-04/slots.csv</code> 522행(주일 365 + 칼럼 157) · <code>exceptions.csv</code> 18행 · <code>schedule_audit.csv</code> 13업무 · 활성 예약기 8 · 다음 7일 43회 충돌 0 · 설교 365/365 · 칼럼 153/157(자동편성 창 밖 4)</p>
   </div>
 </details>
-<details class="m-item" data-phase="0" data-state="wait" id="m-05">
+<details class="m-item" data-phase="0" data-state="done" id="m-05">
   <summary>
     <span class="m-id">M-05</span>
     <span class="m-title">매뉴얼 등록부</span>
-    <span class="m-chips"><span class="tag wait"><span class="dot"></span>대기</span><span class="tag cap">0크레딧</span></span>
+    <span class="m-chips"><span class="tag ok"><span class="dot"></span>완료</span><span class="tag cap">0크레딧</span></span>
     <span class="m-time">25~45분</span>
   </summary>
   <div class="m-body">
@@ -1390,14 +1390,14 @@ details[open].man > summary{border-bottom:1px solid var(--fill)}
       <div><b>완료 기준</b><span>① <code>registry.yml</code> 파싱 성공·고유 ID 25개  ② 공통 경로 4개 존재  ③ 정상·실패 검사표 각 1건  ④ 외부 게시 0건</span></div>
       <div><b>조건</b><span>선행 없음 · 예상 25~45분 · 승인 없음 · 상한 0크레딧 (비공개 등록부)</span></div>
     </div>
-    
+    <p class="m-out"><b>산출</b> <code>/workspace/manuals/</code> registry.json·registry.md + <b>매뉴얼 25개 초안</b> 01~25 · <code>/workspace/trivium-skills/</code> registry.yml·shared 4경로 · 즉시 가동 13 / 인터뷰 대기 12 / 정식 0 · 검사 7건 합격</p>
   </div>
 </details>
-<details class="m-item" data-phase="0" data-state="wait" id="m-06">
+<details class="m-item" data-phase="0" data-state="approval" id="m-06">
   <summary>
     <span class="m-id">M-06</span>
     <span class="m-title">비용 점검 매뉴얼</span>
-    <span class="m-chips"><span class="tag wait"><span class="dot"></span>대기</span><span class="tag cap">0크레딧</span></span>
+    <span class="m-chips"><span class="tag run"><span class="dot"></span>승인 대기</span><span class="tag cap">0크레딧</span></span>
     <span class="m-time">30~60분</span>
   </summary>
   <div class="m-body">
@@ -1410,14 +1410,14 @@ details[open].man > summary{border-bottom:1px solid var(--fill)}
       <div><b>완료 기준</b><span>① 8문답 이상과 종료 확인  ② <code>SKILL.md</code>·<code>files/INDEX.md</code> 경로와 SHA-256  ③ 6개 검사 결과  ④ 정상 통과·단위 불일치 보류 기록</span></div>
       <div><b>조건</b><span>선행 M-01 · 예상 30~60분 · 승인 인터뷰 종료 확인·정식 사용 승인 · 상한 0크레딧 (업무 01)</span></div>
     </div>
-    
+    <p class="m-out"><b>산출</b> <code>private-runs/20261223-M04-M12-phase0-완주/M-06/</code> 인터뷰 질문지 9문답(확인된 답 기재 · 종료 선언 대기) · 드라이런 6검사 합격 · 단위 불일치 보류 표본 · → 승인 대기</p>
   </div>
 </details>
-<details class="m-item" data-phase="0" data-state="wait" id="m-07">
+<details class="m-item" data-phase="0" data-state="approval" id="m-07">
   <summary>
     <span class="m-id">M-07</span>
     <span class="m-title">칼럼 업무 매뉴얼</span>
-    <span class="m-chips"><span class="tag wait"><span class="dot"></span>대기</span><span class="tag cap">0크레딧</span></span>
+    <span class="m-chips"><span class="tag run"><span class="dot"></span>승인 대기</span><span class="tag cap">0크레딧</span></span>
     <span class="m-time">35~70분</span>
   </summary>
   <div class="m-body">
@@ -1430,14 +1430,14 @@ details[open].man > summary{border-bottom:1px solid var(--fill)}
       <div><b>완료 기준</b><span>① 문답 수와 종료 기록  ② <code>SKILL.md</code>와 색인 참조 5종 일치  ③ 6개 검사 결과  ④ 정상·중복·휴재 사례별 판정</span></div>
       <div><b>조건</b><span>선행 M-01 · 예상 35~70분 · 승인 인터뷰 종료 확인·정식 사용 승인 · 상한 0크레딧 (업무 02)</span></div>
     </div>
-    
+    <p class="m-out"><b>산출</b> <code>…/M-07/</code> 02 칼럼 리프레이징 매뉴얼 초안 · 드라이런 6검사 합격 · 정상·중복·휴재 판정 · → 승인 대기</p>
   </div>
 </details>
-<details class="m-item" data-phase="0" data-state="wait" id="m-08">
+<details class="m-item" data-phase="0" data-state="approval" id="m-08">
   <summary>
     <span class="m-id">M-08</span>
     <span class="m-title">설교 업무 매뉴얼</span>
-    <span class="m-chips"><span class="tag wait"><span class="dot"></span>대기</span><span class="tag cap">0크레딧</span></span>
+    <span class="m-chips"><span class="tag run"><span class="dot"></span>승인 대기</span><span class="tag cap">0크레딧</span></span>
     <span class="m-time">35~70분</span>
   </summary>
   <div class="m-body">
@@ -1450,14 +1450,14 @@ details[open].man > summary{border-bottom:1px solid var(--fill)}
       <div><b>완료 기준</b><span>① 문답 수와 종료 기록  ② <code>SKILL.md</code>와 SHA-256  ③ 주일·성경 본문·첨부 대조를 포함한 6개 검사  ④ 정상·날짜 오류·열리지 않는 파일의 판정</span></div>
       <div><b>조건</b><span>선행 M-01 · 예상 35~70분 · 승인 인터뷰 종료 확인·정식 사용 승인 · 상한 0크레딧 (업무 03)</span></div>
     </div>
-    
+    <p class="m-out"><b>산출</b> <code>…/M-08/</code> 03 주일설교 매뉴얼 초안 · 드라이런 6검사 합격 · 날짜 오류·손상 hwpx 검출 · → 승인 대기</p>
   </div>
 </details>
-<details class="m-item" data-phase="0" data-state="wait" id="m-09">
+<details class="m-item" data-phase="0" data-state="done" id="m-09">
   <summary>
     <span class="m-id">M-09</span>
     <span class="m-title">DB 대응표</span>
-    <span class="m-chips"><span class="tag wait"><span class="dot"></span>대기</span><span class="tag cap">0크레딧</span></span>
+    <span class="m-chips"><span class="tag ok"><span class="dot"></span>완료</span><span class="tag cap">0크레딧</span></span>
     <span class="m-time">45~90분</span>
   </summary>
   <div class="m-body">
@@ -1470,14 +1470,14 @@ details[open].man > summary{border-bottom:1px solid var(--fill)}
       <div><b>완료 기준</b><span>① <code>schema-map.csv</code> 15행  ② 기존·미확인 건수 합계 15  ③ 독립 원장 3종의 접근 경계  ④ 실제 스키마 변경 0건</span></div>
       <div><b>조건</b><span>선행 M-03 · 예상 45~90분 · 승인 없음 · 상한 0크레딧 (논리 설계)</span></div>
     </div>
-    
+    <p class="m-out"><b>산출</b> <code>…/M-09/schema-map.csv</code> 15행 — 기존 확인 8 · 미확인 7 · 독립 원장 3종(헌금·라오스 후원·개인 재무) 접근 경계 · 스키마 변경 0</p>
   </div>
 </details>
-<details class="m-item" data-phase="0" data-state="wait" id="m-10">
+<details class="m-item" data-phase="0" data-state="done" id="m-10">
   <summary>
     <span class="m-id">M-10</span>
     <span class="m-title">연동·표기 조사</span>
-    <span class="m-chips"><span class="tag wait"><span class="dot"></span>대기</span><span class="tag cap">0크레딧</span></span>
+    <span class="m-chips"><span class="tag ok"><span class="dot"></span>완료</span><span class="tag cap">0크레딧</span></span>
     <span class="m-time">30~60분</span>
   </summary>
   <div class="m-body">
@@ -1490,14 +1490,14 @@ details[open].man > summary{border-bottom:1px solid var(--fill)}
       <div><b>완료 기준</b><span>① <code>links.csv</code>에 원래 주소·최종 주소·응답·본문 증거  ② <code>interfaces.md</code>에 기존/제안 경로 구분  ③ 표기 차이와 확인 담당자 목록</span></div>
       <div><b>조건</b><span>선행 M-03 · 예상 30~60분 · 승인 없음 · 상한 0크레딧 (정정 후보만)</span></div>
     </div>
-    
+    <p class="m-out"><b>산출</b> <code>…/M-10/links.csv</code> 26행 · <code>interfaces.md</code> — 기존/제안 경로 구분 · 패밀리 링크 anchorai.kr·folia.kr 표기 차이 4건(확인 대기) · 변경 0</p>
   </div>
 </details>
-<details class="m-item" data-phase="0" data-state="wait" id="m-11">
+<details class="m-item" data-phase="0" data-state="done" id="m-11">
   <summary>
     <span class="m-id">M-11</span>
     <span class="m-title">관제 시안·결정표</span>
-    <span class="m-chips"><span class="tag wait"><span class="dot"></span>대기</span><span class="tag cap">0크레딧</span></span>
+    <span class="m-chips"><span class="tag ok"><span class="dot"></span>완료</span><span class="tag cap">0크레딧</span></span>
     <span class="m-time">45~90분</span>
   </summary>
   <div class="m-body">
@@ -1510,14 +1510,14 @@ details[open].man > summary{border-bottom:1px solid var(--fill)}
       <div><b>완료 기준</b><span>① <code>console-preview.html</code>  ② 모바일·PC 화면 각 1장  ③ <code>decisions.md</code>에 미결 사안·기준 시각  ④ 실제 배포·중지 0건</span></div>
       <div><b>조건</b><span>선행 M-01 · 예상 45~90분 · 승인 없음. 중지 여부는 목사님 결정 · 상한 0크레딧 (로컬 화면)</span></div>
     </div>
-    
+    <p class="m-out"><b>산출</b> <code>…/M-11/console-preview.html</code> + PC/모바일 스크린샷(1280·390) · <code>decisions.md</code> D-01~D-10 · 배포·중지 0</p>
   </div>
 </details>
-<details class="m-item" data-phase="0" data-state="wait" id="m-12">
+<details class="m-item" data-phase="0" data-state="renewal" id="m-12">
   <summary>
     <span class="m-id">M-12</span>
     <span class="m-title">갱신 예산 확정</span>
-    <span class="m-chips"><span class="tag wait"><span class="dot"></span>대기</span><span class="tag cap">0크레딧</span></span>
+    <span class="m-chips"><span class="tag sched"><span class="dot"></span>12/29 갱신 대기</span><span class="tag cap">0크레딧</span></span>
     <span class="m-time">15~30분</span>
   </summary>
   <div class="m-body">
@@ -1530,7 +1530,7 @@ details[open].man > summary{border-bottom:1px solid var(--fill)}
       <div><b>완료 기준</b><span>① <code>renewal.csv</code>에 갱신 전후 실측값  ② 청구 단위·환산 근거 또는 확인 필요  ③ <code>budget.md</code>에 가용 변경액과 계산식  ④ 갱신 확인과 예산 판단의 통과 또는 보류 사유</span></div>
       <div><b>조건</b><span>선행 M-01 · 예상 15~30분 · 승인 없음 · 상한 0크레딧 (갱신 후 확인)</span></div>
     </div>
-    
+    <p class="m-out"><b>산출</b> <code>…/M-12/renewal.csv</code> 19행 · <code>budget.md</code> — 갱신 전 잔액 27.5 · 부족분 여유 6.7~부족 2.1(추정) · <b>가용 변경액 0</b> · 12/29 09:00 KST 재확인 → 갱신 대기</p>
   </div>
 </details>
 <details class="m-item" data-phase="1" data-state="wait" id="m-13">
@@ -2020,13 +2020,13 @@ details[open].man > summary{border-bottom:1px solid var(--fill)}
 <section id="view-manuals" role="tabpanel" aria-labelledby="tab-manuals" class="hidden">
   <div class="sec-head">
     <h2 class="section">업무 매뉴얼(스킬) 25개 상태판</h2>
-    <p class="section-sub">출처 <code>REPORT.md</code> A-3 「매뉴얼 체계와 완료 기준 25종」 · 공통 검사 2개 + 업무별 4개 = 6기준 · 증거가 없으면 미검증</p>
+    <p class="section-sub">M-05 등록부 <code>/workspace/manuals/registry.json</code> (2026-12-23) · 공통 검사 2개 + 업무별 4개 = 6기준 · 증거가 없으면 미검증</p>
   </div>
 
   <div class="man-summary">
-    <div class="ms"><span class="l">설계 완료</span><span class="v">25</span><span class="s">REPORT.md에 25종 정의</span></div>
-    <div class="ms"><span class="l">인터뷰 대기</span><span class="v">25</span><span class="s">업무별 8문답 + 종료 선언 전</span></div>
-    <div class="ms"><span class="l">정식 등록</span><span class="v">0</span><span class="s">시험·승인 후 registry.yml 등록</span></div>
+    <div class="ms"><span class="l">등록부 등재(초안)</span><span class="v">25</span><span class="s">01~25 초안 파일 v0.1</span></div>
+    <div class="ms"><span class="l">즉시 가동 가능</span><span class="v">13</span><span class="s">기준 문서·경로 확인 · 드라이런 일부</span></div>
+    <div class="ms"><span class="l">인터뷰·확인 대기</span><span class="v">12</span><span class="s">정식 등록 0 · 승인 전</span></div>
   </div>
 
   <p class="sec-note">진행 절차: 한 번에 한 질문(①계기·빈도 ②입력 위치 ③순서 ④판단 규칙 ⑤예외 ⑥톤·좋은 예시 ⑦확인 방법 ⑧승인·금지 범위 ⑨비용·복구) → 초안 → 정상·실패 표본 시험 → 목사님 승인 → 사용.</p>
@@ -2035,52 +2035,52 @@ details[open].man > summary{border-bottom:1px solid var(--fill)}
     <h3 class="sub-h">01~12 · 운영비 · 콘텐츠 · 발행 <small>12종</small></h3>
     <div class="man-list">
 <details class="man">
-  <summary><span class="man-no">01</span><span class="man-name">크레딧 일일 점검</span><span class="tag wait"><span class="dot"></span>설계 완료 · 인터뷰 대기</span></summary>
-  <div class="man-body"><span class="man-cap">업무별 검증 4개</span><ul class="man-checks"><li>측정 시각 표시</li><li>시작/종료 잔액 대조</li><li>Build/Run/충전 분리</li><li>갱신 전 부족분 재계산</li></ul></div>
+  <summary><span class="man-no">01</span><span class="man-name">크레딧 일일 점검</span><span class="tag ok"><span class="dot"></span>즉시 가동 가능 (초안)</span></summary>
+  <div class="man-body"><span class="man-cap">업무별 검증 4개 · 초안 파일 <code>01-credit-review.md</code></span><ul class="man-checks"><li>측정 시각 표시</li><li>시작/종료 잔액 대조</li><li>Build/Run/충전 분리</li><li>갱신 전 부족분 재계산</li></ul></div>
 </details>
 <details class="man">
-  <summary><span class="man-no">02</span><span class="man-name">질문들 리프레이징</span><span class="tag wait"><span class="dot"></span>설계 완료 · 인터뷰 대기</span></summary>
-  <div class="man-body"><span class="man-cap">업무별 검증 4개</span><ul class="man-checks"><li>원문 ID 보존</li><li>수치·인용 대조</li><li>예약일과 예외일 일치</li><li>승인본 해시 일치</li></ul></div>
+  <summary><span class="man-no">02</span><span class="man-name">질문들 리프레이징</span><span class="tag ok"><span class="dot"></span>즉시 가동 가능 (초안)</span></summary>
+  <div class="man-body"><span class="man-cap">업무별 검증 4개 · 초안 파일 <code>02-column-rephrase.md</code></span><ul class="man-checks"><li>원문 ID 보존</li><li>수치·인용 대조</li><li>예약일과 예외일 일치</li><li>승인본 해시 일치</li></ul></div>
 </details>
 <details class="man">
-  <summary><span class="man-no">03</span><span class="man-name">주일설교 교체</span><span class="tag wait"><span class="dot"></span>설계 완료 · 인터뷰 대기</span></summary>
-  <div class="man-body"><span class="man-cap">업무별 검증 4개</span><ul class="man-checks"><li>주일과 ID 일치</li><li>성경 본문 대조</li><li>HWPX 실제 열기</li><li>교회 다운로드본 일치</li></ul></div>
+  <summary><span class="man-no">03</span><span class="man-name">주일설교 교체</span><span class="tag ok"><span class="dot"></span>즉시 가동 가능 (초안)</span></summary>
+  <div class="man-body"><span class="man-cap">업무별 검증 4개 · 초안 파일 <code>03-sunday-sermon.md</code></span><ul class="man-checks"><li>주일과 ID 일치</li><li>성경 본문 대조</li><li>HWPX 실제 열기</li><li>교회 다운로드본 일치</li></ul></div>
 </details>
 <details class="man">
-  <summary><span class="man-no">04</span><span class="man-name">80일 성경낭독</span><span class="tag wait"><span class="dot"></span>설계 완료 · 인터뷰 대기</span></summary>
-  <div class="man-body"><span class="man-cap">업무별 검증 4개</span><ul class="man-checks"><li>일차 1~80 중복·누락 대조</li><li>파일 크기·해시</li><li>재생·길이 확인</li><li>음성 공개 범위 확인</li></ul></div>
+  <summary><span class="man-no">04</span><span class="man-name">80일 성경낭독</span><span class="tag ok"><span class="dot"></span>즉시 가동 가능 (초안)</span></summary>
+  <div class="man-body"><span class="man-cap">업무별 검증 4개 · 초안 파일 <code>04-80day-bible-reading.md</code></span><ul class="man-checks"><li>일차 1~80 중복·누락 대조</li><li>파일 크기·해시</li><li>재생·길이 확인</li><li>음성 공개 범위 확인</li></ul></div>
 </details>
 <details class="man">
-  <summary><span class="man-no">05</span><span class="man-name">1분 쇼츠 제작</span><span class="tag wait"><span class="dot"></span>설계 완료 · 인터뷰 대기</span></summary>
-  <div class="man-body"><span class="man-cap">업무별 검증 4개</span><ul class="man-checks"><li>승인 대본 대조</li><li>60초 목표 실측</li><li>지정 세로 규격</li><li>자막과 음성 대조</li></ul></div>
+  <summary><span class="man-no">05</span><span class="man-name">1분 쇼츠 제작</span><span class="tag ok"><span class="dot"></span>즉시 가동 가능 (초안)</span></summary>
+  <div class="man-body"><span class="man-cap">업무별 검증 4개 · 초안 파일 <code>05-one-minute-shorts.md</code></span><ul class="man-checks"><li>승인 대본 대조</li><li>60초 목표 실측</li><li>지정 세로 규격</li><li>자막과 음성 대조</li></ul></div>
 </details>
 <details class="man">
-  <summary><span class="man-no">06</span><span class="man-name">5채널 발행</span><span class="tag wait"><span class="dot"></span>설계 완료 · 인터뷰 대기</span></summary>
-  <div class="man-body"><span class="man-cap">업무별 검증 4개</span><ul class="man-checks"><li>계정 식별자 일치</li><li>발송 키 중복 0</li><li>대상별 원격 ID 확보</li><li>공개 재생 확인</li></ul></div>
+  <summary><span class="man-no">06</span><span class="man-name">5채널 발행</span><span class="tag ok"><span class="dot"></span>즉시 가동 가능 (초안)</span></summary>
+  <div class="man-body"><span class="man-cap">업무별 검증 4개 · 초안 파일 <code>06-five-channel-publish.md</code></span><ul class="man-checks"><li>계정 식별자 일치</li><li>발송 키 중복 0</li><li>대상별 원격 ID 확보</li><li>공개 재생 확인</li></ul></div>
 </details>
 <details class="man">
-  <summary><span class="man-no">07</span><span class="man-name">일요 사유의 밤</span><span class="tag wait"><span class="dot"></span>설계 완료 · 인터뷰 대기</span></summary>
-  <div class="man-body"><span class="man-cap">업무별 검증 4개</span><ul class="man-checks"><li>주일 일자</li><li>180초 목표 실측</li><li>통글 누락 대조</li><li>실제 재생</li></ul></div>
+  <summary><span class="man-no">07</span><span class="man-name">일요 사유의 밤</span><span class="tag ok"><span class="dot"></span>즉시 가동 가능 (초안)</span></summary>
+  <div class="man-body"><span class="man-cap">업무별 검증 4개 · 초안 파일 <code>07-sunday-3min-reading.md</code></span><ul class="man-checks"><li>주일 일자</li><li>180초 목표 실측</li><li>통글 누락 대조</li><li>실제 재생</li></ul></div>
 </details>
 <details class="man">
-  <summary><span class="man-no">08</span><span class="man-name">부부의 책 이야기</span><span class="tag wait"><span class="dot"></span>설계 완료 · 인터뷰 대기</span></summary>
-  <div class="man-body"><span class="man-cap">업무별 검증 4개</span><ul class="man-checks"><li>서명·저자 대조</li><li>두 출연자 승인</li><li>인용 위치 기록</li><li>최종 음성 재생</li></ul></div>
+  <summary><span class="man-no">08</span><span class="man-name">부부의 책 이야기</span><span class="tag wait"><span class="dot"></span>인터뷰·확인 대기</span></summary>
+  <div class="man-body"><span class="man-cap">업무별 검증 4개 · 초안 파일 <code>08-couple-book-story.md</code></span><ul class="man-checks"><li>서명·저자 대조</li><li>두 출연자 승인</li><li>인용 위치 기록</li><li>최종 음성 재생</li></ul></div>
 </details>
 <details class="man">
-  <summary><span class="man-no">09</span><span class="man-name">트리비움 저널</span><span class="tag wait"><span class="dot"></span>설계 완료 · 인터뷰 대기</span></summary>
-  <div class="man-body"><span class="man-cap">업무별 검증 4개</span><ul class="man-checks"><li>수요일·호수 일치</li><li>출처 열림</li><li>첨부 열림</li><li>동의 명단·중복 대조</li></ul></div>
+  <summary><span class="man-no">09</span><span class="man-name">트리비움 저널</span><span class="tag wait"><span class="dot"></span>인터뷰·확인 대기</span></summary>
+  <div class="man-body"><span class="man-cap">업무별 검증 4개 · 초안 파일 <code>09-trivium-journal.md</code></span><ul class="man-checks"><li>수요일·호수 일치</li><li>출처 열림</li><li>첨부 열림</li><li>동의 명단·중복 대조</li></ul></div>
 </details>
 <details class="man">
-  <summary><span class="man-no">10</span><span class="man-name">세상의 모든 지식들</span><span class="tag wait"><span class="dot"></span>설계 완료 · 인터뷰 대기</span></summary>
-  <div class="man-body"><span class="man-cap">업무별 검증 4개</span><ul class="man-checks"><li>기준일 일치</li><li>원문 링크 열림</li><li>핵심 수치 대조</li><li>08시 예약·전달 기록 구분</li></ul></div>
+  <summary><span class="man-no">10</span><span class="man-name">세상의 모든 지식들</span><span class="tag ok"><span class="dot"></span>즉시 가동 가능 (초안)</span></summary>
+  <div class="man-body"><span class="man-cap">업무별 검증 4개 · 초안 파일 <code>10-daily-knowledge.md</code></span><ul class="man-checks"><li>기준일 일치</li><li>원문 링크 열림</li><li>핵심 수치 대조</li><li>08시 예약·전달 기록 구분</li></ul></div>
 </details>
 <details class="man">
-  <summary><span class="man-no">11</span><span class="man-name">AI 소식·도구 비교판</span><span class="tag wait"><span class="dot"></span>설계 완료 · 인터뷰 대기</span></summary>
-  <div class="man-body"><span class="man-cap">업무별 검증 4개</span><ul class="man-checks"><li>확인일 표시</li><li>요금 단위 대조</li><li>전일 중복 표시</li><li>08시 15분 처리 기록</li></ul></div>
+  <summary><span class="man-no">11</span><span class="man-name">AI 소식·도구 비교판</span><span class="tag ok"><span class="dot"></span>즉시 가동 가능 (초안)</span></summary>
+  <div class="man-body"><span class="man-cap">업무별 검증 4개 · 초안 파일 <code>11-ai-radar.md</code></span><ul class="man-checks"><li>확인일 표시</li><li>요금 단위 대조</li><li>전일 중복 표시</li><li>08시 15분 처리 기록</li></ul></div>
 </details>
 <details class="man">
-  <summary><span class="man-no">12</span><span class="man-name">도서관 칼럼 동기화</span><span class="tag wait"><span class="dot"></span>설계 완료 · 인터뷰 대기</span></summary>
-  <div class="man-body"><span class="man-cap">업무별 검증 4개</span><ul class="man-checks"><li>앵커 ID 일치</li><li>공개본 해시 일치</li><li>초안 노출 0</li><li>쓰기 요청 차단</li></ul></div>
+  <summary><span class="man-no">12</span><span class="man-name">도서관 칼럼 동기화</span><span class="tag wait"><span class="dot"></span>인터뷰·확인 대기</span></summary>
+  <div class="man-body"><span class="man-cap">업무별 검증 4개 · 초안 파일 <code>12-library-column-sync.md</code></span><ul class="man-checks"><li>앵커 ID 일치</li><li>공개본 해시 일치</li><li>초안 노출 0</li><li>쓰기 요청 차단</li></ul></div>
 </details>
     </div>
   </div>
@@ -2088,40 +2088,40 @@ details[open].man > summary{border-bottom:1px solid var(--fill)}
     <h3 class="sub-h">13~21 · 교육 · 학사 · 목회 · 재무 <small>9종</small></h3>
     <div class="man-list">
 <details class="man">
-  <summary><span class="man-no">13</span><span class="man-name">아침학교 학사</span><span class="tag wait"><span class="dot"></span>설계 완료 · 인터뷰 대기</span></summary>
-  <div class="man-body"><span class="man-cap">업무별 검증 4개</span><ul class="man-checks"><li>학기·반 일치</li><li>담당 교사 일치</li><li>타 반 접근 거부</li><li>종료 권한 회수</li></ul></div>
+  <summary><span class="man-no">13</span><span class="man-name">아침학교 학사</span><span class="tag wait"><span class="dot"></span>인터뷰·확인 대기</span></summary>
+  <div class="man-body"><span class="man-cap">업무별 검증 4개 · 초안 파일 <code>13-morning-school-academics.md</code></span><ul class="man-checks"><li>학기·반 일치</li><li>담당 교사 일치</li><li>타 반 접근 거부</li><li>종료 권한 회수</li></ul></div>
 </details>
 <details class="man">
-  <summary><span class="man-no">14</span><span class="man-name">30역량 이중 평가</span><span class="tag wait"><span class="dot"></span>설계 완료 · 인터뷰 대기</span></summary>
-  <div class="man-body"><span class="man-cap">업무별 검증 4개</span><ul class="man-checks"><li>공식 항목 30개 대조</li><li>기준 버전 동일</li><li>두 평가 결과 분리</li><li>합산·공개 규칙 대조</li></ul></div>
+  <summary><span class="man-no">14</span><span class="man-name">30역량 이중 평가</span><span class="tag wait"><span class="dot"></span>인터뷰·확인 대기</span></summary>
+  <div class="man-body"><span class="man-cap">업무별 검증 4개 · 초안 파일 <code>14-30-competency-dual-eval.md</code></span><ul class="man-checks"><li>공식 항목 30개 대조</li><li>기준 버전 동일</li><li>두 평가 결과 분리</li><li>합산·공개 규칙 대조</li></ul></div>
 </details>
 <details class="man">
-  <summary><span class="man-no">15</span><span class="man-name">레토릭·에세이</span><span class="tag wait"><span class="dot"></span>설계 완료 · 인터뷰 대기</span></summary>
-  <div class="man-body"><span class="man-cap">업무별 검증 4개</span><ul class="man-checks"><li>제출 ID 연결</li><li>녹음/문서 열림</li><li>작성자 일치</li><li>다른 학생 접근 차단</li></ul></div>
+  <summary><span class="man-no">15</span><span class="man-name">레토릭·에세이</span><span class="tag wait"><span class="dot"></span>인터뷰·확인 대기</span></summary>
+  <div class="man-body"><span class="man-cap">업무별 검증 4개 · 초안 파일 <code>15-rhetoric-essay.md</code></span><ul class="man-checks"><li>제출 ID 연결</li><li>녹음/문서 열림</li><li>작성자 일치</li><li>다른 학생 접근 차단</li></ul></div>
 </details>
 <details class="man">
-  <summary><span class="man-no">16</span><span class="man-name">강좌 100</span><span class="tag wait"><span class="dot"></span>설계 완료 · 인터뷰 대기</span></summary>
-  <div class="man-body"><span class="man-cap">업무별 검증 4개</span><ul class="man-checks"><li>차시 순서 고유</li><li>미리보기 범위</li><li>수강 기간 유효</li><li>만료 접근 거부</li></ul></div>
+  <summary><span class="man-no">16</span><span class="man-name">강좌 100</span><span class="tag wait"><span class="dot"></span>인터뷰·확인 대기</span></summary>
+  <div class="man-body"><span class="man-cap">업무별 검증 4개 · 초안 파일 <code>16-course-100.md</code></span><ul class="man-checks"><li>차시 순서 고유</li><li>미리보기 범위</li><li>수강 기간 유효</li><li>만료 접근 거부</li></ul></div>
 </details>
 <details class="man">
-  <summary><span class="man-no">17</span><span class="man-name">성도 명부 변경</span><span class="tag wait"><span class="dot"></span>설계 완료 · 인터뷰 대기</span></summary>
-  <div class="man-body"><span class="man-cap">업무별 검증 4개</span><ul class="man-checks"><li>대상 식별자 대조</li><li>변경 전후 필드 확인</li><li>추출 권한 거부 시험</li><li>변경 이력 보존</li></ul></div>
+  <summary><span class="man-no">17</span><span class="man-name">성도 명부 변경</span><span class="tag wait"><span class="dot"></span>인터뷰·확인 대기</span></summary>
+  <div class="man-body"><span class="man-cap">업무별 검증 4개 · 초안 파일 <code>17-member-roster.md</code></span><ul class="man-checks"><li>대상 식별자 대조</li><li>변경 전후 필드 확인</li><li>추출 권한 거부 시험</li><li>변경 이력 보존</li></ul></div>
 </details>
 <details class="man">
-  <summary><span class="man-no">18</span><span class="man-name">헌금 약정·정산</span><span class="tag wait"><span class="dot"></span>설계 완료 · 인터뷰 대기</span></summary>
-  <div class="man-body"><span class="man-cap">업무별 검증 4개</span><ul class="man-checks"><li>3종 코드 대조</li><li>약정/결제/정산 구분</li><li>거래 ID 중복 0</li><li>승인 증빙 합계 대조</li></ul></div>
+  <summary><span class="man-no">18</span><span class="man-name">헌금 약정·정산</span><span class="tag wait"><span class="dot"></span>인터뷰·확인 대기</span></summary>
+  <div class="man-body"><span class="man-cap">업무별 검증 4개 · 초안 파일 <code>18-offering-covenant.md</code></span><ul class="man-checks"><li>3종 코드 대조</li><li>약정/결제/정산 구분</li><li>거래 ID 중복 0</li><li>승인 증빙 합계 대조</li></ul></div>
 </details>
 <details class="man">
-  <summary><span class="man-no">19</span><span class="man-name">재무·고정지출</span><span class="tag wait"><span class="dot"></span>설계 완료 · 인터뷰 대기</span></summary>
-  <div class="man-body"><span class="man-cap">업무별 검증 4개</span><ul class="man-checks"><li>증빙 참조 확인</li><li>통화·금액 일치</li><li>중복 지출 대조</li><li>월 합계 재계산</li></ul></div>
+  <summary><span class="man-no">19</span><span class="man-name">재무·고정지출</span><span class="tag wait"><span class="dot"></span>인터뷰·확인 대기</span></summary>
+  <div class="man-body"><span class="man-cap">업무별 검증 4개 · 초안 파일 <code>19-finance-fixed-costs.md</code></span><ul class="man-checks"><li>증빙 참조 확인</li><li>통화·금액 일치</li><li>중복 지출 대조</li><li>월 합계 재계산</li></ul></div>
 </details>
 <details class="man">
-  <summary><span class="man-no">20</span><span class="man-name">라오스 후원</span><span class="tag wait"><span class="dot"></span>설계 완료 · 인터뷰 대기</span></summary>
-  <div class="man-body"><span class="man-cap">업무별 검증 4개</span><ul class="man-checks"><li>사업 ID 일치</li><li>수신 동의 대조</li><li>취소·정산 대조</li><li>교회 원장 혼입 0</li></ul></div>
+  <summary><span class="man-no">20</span><span class="man-name">라오스 후원</span><span class="tag wait"><span class="dot"></span>인터뷰·확인 대기</span></summary>
+  <div class="man-body"><span class="man-cap">업무별 검증 4개 · 초안 파일 <code>20-laos-sponsorship.md</code></span><ul class="man-checks"><li>사업 ID 일치</li><li>수신 동의 대조</li><li>취소·정산 대조</li><li>교회 원장 혼입 0</li></ul></div>
 </details>
 <details class="man">
-  <summary><span class="man-no">21</span><span class="man-name">라오스 읽음·다국어</span><span class="tag wait"><span class="dot"></span>설계 완료 · 인터뷰 대기</span></summary>
-  <div class="man-body"><span class="man-cap">업무별 검증 4개</span><ul class="man-checks"><li>본인 기록만 조회</li><li>원문 버전 연결</li><li>번역 검수자 기록</li><li>언어별 링크 열림</li></ul></div>
+  <summary><span class="man-no">21</span><span class="man-name">라오스 읽음·다국어</span><span class="tag wait"><span class="dot"></span>인터뷰·확인 대기</span></summary>
+  <div class="man-body"><span class="man-cap">업무별 검증 4개 · 초안 파일 <code>21-laos-reading-i18n.md</code></span><ul class="man-checks"><li>본인 기록만 조회</li><li>원문 버전 연결</li><li>번역 검수자 기록</li><li>언어별 링크 열림</li></ul></div>
 </details>
     </div>
   </div>
@@ -2129,20 +2129,20 @@ details[open].man > summary{border-bottom:1px solid var(--fill)}
     <h3 class="sub-h">22~25 · 시스템 · 문서 · 품질 <small>4종</small></h3>
     <div class="man-list">
 <details class="man">
-  <summary><span class="man-no">22</span><span class="man-name">사이트 변경·복구</span><span class="tag wait"><span class="dot"></span>설계 완료 · 인터뷰 대기</span></summary>
-  <div class="man-body"><span class="man-cap">업무별 검증 4개</span><ul class="man-checks"><li>승인 변경 목록 일치</li><li>모바일/PC 화면 증거</li><li>크레딧 전후 기록</li><li>이전 버전 복구 시험</li></ul></div>
+  <summary><span class="man-no">22</span><span class="man-name">사이트 변경·복구</span><span class="tag ok"><span class="dot"></span>즉시 가동 가능 (초안)</span></summary>
+  <div class="man-body"><span class="man-cap">업무별 검증 4개 · 초안 파일 <code>22-site-change-recovery.md</code></span><ul class="man-checks"><li>승인 변경 목록 일치</li><li>모바일/PC 화면 증거</li><li>크레딧 전후 기록</li><li>이전 버전 복구 시험</li></ul></div>
 </details>
 <details class="man">
-  <summary><span class="man-no">23</span><span class="man-name">링크·브랜드 검사</span><span class="tag wait"><span class="dot"></span>설계 완료 · 인터뷰 대기</span></summary>
-  <div class="man-body"><span class="man-cap">업무별 검증 4개</span><ul class="man-checks"><li>표준 표기 대조</li><li>최종 이동 주소</li><li>예상 페이지 본문</li><li>잘못된 링크 목록</li></ul></div>
+  <summary><span class="man-no">23</span><span class="man-name">링크·브랜드 검사</span><span class="tag ok"><span class="dot"></span>즉시 가동 가능 (초안)</span></summary>
+  <div class="man-body"><span class="man-cap">업무별 검증 4개 · 초안 파일 <code>23-link-brand-check.md</code></span><ul class="man-checks"><li>표준 표기 대조</li><li>최종 이동 주소</li><li>예상 페이지 본문</li><li>잘못된 링크 목록</li></ul></div>
 </details>
 <details class="man">
-  <summary><span class="man-no">24</span><span class="man-name">HWPX·PDF·한메일</span><span class="tag wait"><span class="dot"></span>설계 완료 · 인터뷰 대기</span></summary>
-  <div class="man-body"><span class="man-cap">업무별 검증 4개</span><ul class="man-checks"><li>두 파일 열림</li><li>한글/쪽수/표 확인</li><li>수신자·첨부 대조</li><li>발송 전 승인 및 결과 ID</li></ul></div>
+  <summary><span class="man-no">24</span><span class="man-name">HWPX·PDF·한메일</span><span class="tag ok"><span class="dot"></span>즉시 가동 가능 (초안)</span></summary>
+  <div class="man-body"><span class="man-cap">업무별 검증 4개 · 초안 파일 <code>24-hwpx-pdf-hanmail.md</code></span><ul class="man-checks"><li>두 파일 열림</li><li>한글/쪽수/표 확인</li><li>수신자·첨부 대조</li><li>발송 전 승인 및 결과 ID</li></ul></div>
 </details>
 <details class="man">
-  <summary><span class="man-no">25</span><span class="man-name">예약·관제 점검</span><span class="tag wait"><span class="dot"></span>설계 완료 · 인터뷰 대기</span></summary>
-  <div class="man-body"><span class="man-cap">업무별 검증 4개</span><ul class="man-checks"><li>활성 실행기 1개</li><li>KST 변환 확인</li><li>마지막 갱신 시각</li><li>실패 통보 모의 시험</li></ul></div>
+  <summary><span class="man-no">25</span><span class="man-name">예약·관제 점검</span><span class="tag ok"><span class="dot"></span>즉시 가동 가능 (초안)</span></summary>
+  <div class="man-body"><span class="man-cap">업무별 검증 4개 · 초안 파일 <code>25-schedule-console-check.md</code></span><ul class="man-checks"><li>활성 실행기 1개</li><li>KST 변환 확인</li><li>마지막 갱신 시각</li><li>실패 통보 모의 시험</li></ul></div>
 </details>
     </div>
   </div>
@@ -2426,7 +2426,7 @@ details[open].man > summary{border-bottom:1px solid var(--fill)}
 
     <p class="foot">출처: work/ai-team-guide/research-summary.md(실사용 평가) · work/ai-team-guide/ai-self-analysis.md(각 AI 자체 분석 원문) · 목사님 계정 실측(2026-12-18). 모델·요금·한도는 2~6주 단위로 바뀝니다.</p>
   </section>
-  <p class="console-foot">트리비움 AI 관제판 · 실측 2026-12-23 13:26 KST · 러버블 크레딧 0 · GitHub Pages + 피클 미니앱<br>외부 웹의 4자리 PIN은 화면 가림용 편의 잠금이며 서버 보안 권한이 아닙니다. 비밀번호·토큰·개인 명부는 이 공개 페이지에 없습니다.</p>
+  <p class="console-foot">트리비움 AI 관제판 · Phase 0 갱신 2026-12-23 15:45 KST (실측 13:26) · 러버블 크레딧 0 · GitHub Pages + 피클 미니앱<br>외부 웹의 4자리 PIN은 화면 가림용 편의 잠금이며 서버 보안 권한이 아닙니다. 비밀번호·토큰·개인 명부는 이 공개 페이지에 없습니다.</p>
 </div>
 
 <div class="backdrop hidden" id="sheetBackdrop"></div>
