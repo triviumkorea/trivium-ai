@@ -1335,6 +1335,20 @@ details[open].man > summary{border-bottom:1px solid var(--fill)}
 .tv-board .tv-sched .tv-verify dd {font-size:var(--tv-md)}
 @media (max-width:1020px) { .tv-board .tv-sched .tv-hero {grid-template-columns:minmax(0,1fr)} }
 
+/* 최종본 양식 기준 (2026-12-25 확정) — 매뉴얼 25 탭 */
+.tv-board .tv-final{margin-top:var(--tv-4); border:1px solid var(--tv-line); border-radius:var(--tv-rl); background:var(--card); padding:var(--tv-4) var(--tv-5)}
+.tv-board .tv-final-head{display:flex; align-items:baseline; flex-wrap:wrap; gap:var(--tv-2)}
+.tv-board .tv-final-head h2{font-size:var(--tv-md); line-height:20px}
+.tv-board .tv-final-grid{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:var(--tv-3); margin-top:var(--tv-3)}
+.tv-board .tv-final-grid article{border:1px solid var(--tv-line); border-radius:var(--tv-rm); background:var(--tv-head); padding:var(--tv-3) var(--tv-4); min-width:0}
+.tv-board .tv-final-grid h3{font-size:var(--tv-base); line-height:1.4; margin-bottom:var(--tv-2)}
+.tv-board .tv-final-src{font-size:var(--tv-xs); color:var(--tv-muted); margin-bottom:var(--tv-2); line-height:1.55}
+.tv-board .tv-final-grid ol{margin:0; padding-left:1.35em; font-size:var(--tv-sm); line-height:1.62; display:grid; gap:3px}
+.tv-board .tv-final-apply{margin-top:var(--tv-2); font-size:var(--tv-xs); color:var(--tv-muted)}
+.tv-board .tv-final-rule{margin-top:var(--tv-3); padding-top:var(--tv-3); border-top:1px solid var(--tv-soft); font-size:var(--tv-sm); line-height:1.6}
+.tv-board .tv-final code{font-family:inherit; font-size:inherit; background:var(--fill); border-radius:4px; padding:0 3px}
+@media (max-width:760px){.tv-board .tv-final-grid{grid-template-columns:minmax(0,1fr)}}
+
 </style>
 </head>
 <body class="locked">
@@ -2618,10 +2632,40 @@ details[open].man > summary{border-bottom:1px solid var(--fill)}
       <dl class="tv-metrics">
         <div><dt>정식 등록</dt><dd class="tv-good">25<small>/ 25</small></dd><dd class="tv-hint">등록률 100% · v1.0-active</dd></div>
         <div><dt>추가 확인</dt><dd class="tv-warn">41<small>건</small></dd><dd class="tv-hint">22개 매뉴얼 §17</dd></div>
-        <div><dt>확정 기본값</dt><dd>3<small>개</small></dd><dd class="tv-hint">01~03 확정 · 위험 높음 13종</dd></div>
+        <div><dt>확정 기본값</dt><dd>4<small>개</small></dd><dd class="tv-hint">01~04 확정 · 최종본 기준 12/25</dd></div>
       </dl>
     </section>
   </div>
+  <section class="tv-final" id="tv-final-standards" aria-label="최종본 양식 기준 (2026-12-25 확정)">
+    <div class="tv-final-head">
+      <h2>최종본 양식 기준</h2>
+      <span class="tv-stamp">2026-12-25 확정 · 장대은 목사님 지시 · 영구 적용</span>
+    </div>
+    <div class="tv-final-grid">
+      <article>
+        <h3>주일설교 2027~2033 · 문집 최종본 <code>03</code></h3>
+        <p class="tv-final-src">원본 <code>work/sermons-final-2027-2033/20?? 주일설교문집 최종본 수정판 (수정표시).hwpx</code> 7권 · 계획서 <code>001_2027-2033 주일설교 계획서.hwpx</code> 우선 · <code>002</code> 연결 해설서는 제외</p>
+        <ol>
+          <li><b>앞부분</b> 표지 → <code>차례</code> 4열: 날짜 | 절기·주차 | 설교 제목 | 본문 (부제 줄은 2027년만)</li>
+          <li><b>편별</b> <code>YYYY년 M월 D일 주일   N주차  ·  절기</code> → 빈 줄 → 제목 → (2027년만) <code>부제</code> → 빈 줄 → <code>본문  창세기 1:26–2:3</code> → 빈 줄 → <code>주차 대주제</code>(49주차만) → <code>찬송 · 복음성가</code> → 빈 줄 → 설교 원고 구획 → 빈 줄 → <code>다음 주 설교 예고</code></li>
+          <li><b>인용</b> 최종본 그대로 <code>‘…’</code> (<code>“…”</code> 0건) · 원문 그대로 · <code>meta.occasion</code> 불변</li>
+        </ol>
+        <p class="tv-final-apply">적용: 앵커 AI 예약 대기 365편 · 도서관교회 주일설교 다운로드본</p>
+      </article>
+      <article>
+        <h3>80일 성경읽기학교 해설서 제2판 · <code>04</code></h3>
+        <p class="tv-final-src">원본 <code>work/sermons-final-2027-2033/80일 성경읽기학교 해설서 제2판 (수정표시).hwp</code> · 80일 전수 263쪽</p>
+        <ol>
+          <li><code>NN일차  제목</code> → <code>본문  …  |  신규 …  |  읽기 …</code> (한 칸 띄고) → <code>1회 … · 2회 … · 3회 … · 4회 …</code></li>
+          <li>(빈 줄) <code>제목</code> — 그날의 한 줄 핵심 문장</li>
+          <li>(빈 줄) <code>오늘 만나는 하나님</code> → (빈 줄) <code>핵심 키워드</code> → (빈 줄) <code>본문 개요</code> → (빈 줄) <code>맥락</code> → (빈 줄) <code>해설</code> → (빈 줄) <code>이 본문에서 만나는 하나님</code> → (빈 줄) <code>나눔과 실천</code></li>
+          <li><code>나눔과 실천</code> = <code>나눈 이유</code> · <code>하나님 묵상</code> · <code>질문</code> · <code>오늘의 실천</code> 4줄</li>
+        </ol>
+        <p class="tv-final-apply">적용: 도서관교회 80일 성경읽기학교 화면·문서·인쇄본 · 항목 이름은 제2판 원문 표기</p>
+      </article>
+    </div>
+    <p class="tv-final-rule"><b>Lovable 0크레딧 원칙</b> — 양식·문구 반영에 Lovable 에디터를 열지 않는다 · 체크포인트(<code>계속</code>/<code>마무리하기</code>)는 승인 없이 클릭 금지</p>
+  </section>
   <div class="tv-list">
     <div class="tv-tools">
       <h2>업무 매뉴얼 <span class="tv-total" aria-live="polite">25</span></h2>
@@ -2698,7 +2742,7 @@ details[open].man > summary{border-bottom:1px solid var(--fill)}
           <span class="tv-risk tv-center"><span class="tv-label">위험도</span><span class="tv-badge" data-tone="high">높음</span></span>
           <span class="tv-tests"><span class="tv-label">검증</span><span class="tv-cells" role="img" aria-label="J03-1 주일과 ID 일치 · J03-2 성경 본문 대조 · J03-3 HWPX 실제 열기 · J03-4 교회 다운로드본 일치"><i data-test="unknown" title="C1 원본 일치 — 공통 검사(전 매뉴얼 공통)"></i><i data-test="unknown" title="C2 권한·금지 데이터 — 공통 검사(전 매뉴얼 공통)"></i><i data-test="pass" title="J03-1 주일과 ID 일치 — M-04 드라이런: 365/365 · rev 9 — 통과"></i><i data-test="pass" title="J03-2 성경 본문 대조 — 12/21 검증: 365/365 일치 — 통과"></i><i data-test="pass" title="J03-3 HWPX 실제 열기 — 12/21: 6파일 반영 후 365편 분류 0·PDF 일치 — 통과"></i><i data-test="pass" title="J03-4 교회 다운로드본 일치 — 12/22 캐시 쿼리 후 라이브 확인(표본) — 통과 · 전수 해시는 다음 실행"></i></span><span>4/4 통과</span></span>
           <span class="tv-issue tv-center"><span class="tv-label">§17</span><span class="tv-badge" data-tone="zero">—</span></span>
-          <span class="tv-remark tv-cut" title="확정 기본값: 원문 그대로 · `meta.occasion` 불변."><span class="tv-label">확정 기본값</span>원문 그대로 · `meta.occasion` 불변</span>
+          <span class="tv-remark tv-cut" title="확정 기본값: 최종본 양식(12/25 확정) · 원문 그대로 · `meta.occasion` 불변."><span class="tv-label">확정 기본값</span>최종본 양식 12/25 · 원문 그대로</span>
           <span class="tv-status tv-right"><span class="tv-badge" data-tone="active">v1.0-active</span></span>
         </summary>
         <div class="tv-body"><dl>
@@ -2708,15 +2752,16 @@ details[open].man > summary{border-bottom:1px solid var(--fill)}
           <dt>드라이런 · 시험</dt><dd><ul class="tv-results"><li><b>J03-1</b> <span>M-04 드라이런: 365/365 · rev 9 — 통과</span></li><li><b>J03-2</b> <span>12/21 검증: 365/365 일치 — 통과</span></li><li><b>J03-3</b> <span>12/21: 6파일 반영 후 365편 분류 0·PDF 일치 — 통과</span></li><li><b>J03-4</b> <span>12/22 캐시 쿼리 후 라이브 확인(표본) — 통과 · 전수 해시는 다음 실행</span></li></ul></dd>
           <dt>§17 확인 0건</dt><dd>없음 — 2026-12-23 기준 남은 확인 항목 없음.</dd>
           <dt>확정 기본값</dt><dd>원문 그대로 · `meta.occasion` 불변.</dd>
-          <dt class="tv-ban">하지 말 것</dt><dd><ul><li>라이브 첨부 교체(승인 없이)</li><li>성경 인용·신학적 판단 임의 변경</li><li>373편·156편 일괄 이전</li><li>추가 프롬프트 제출</li><li>성탄 추가 원고 삭제·이동</li><li>`meta.occasion`·`questions`·승인 값 임의 변경</li></ul></dd>
-          <dt>파일 · 관리</dt><dd><code>03-sunday-sermon.md</code> · 1.0-active · 최근 시험 2026-12-23 · 장대은 목사님(승인) · 피클(실행)</dd>
+          <dt>최종본 양식 (2026-12-25 확정)</dt><dd>원본: <code>work/sermons-final-2027-2033/20?? 주일설교문집 최종본 수정판 (수정표시).hwpx</code> 7권 · 계획서 <code>001_2027-2033 주일설교 계획서.hwpx</code> 우선 · <code>002_…연결 해설서.hwpx</code> 제외. 앞부분 표지·<code>차례</code> 4열(날짜 | 절기·주차 | 설교 제목 | 본문) → 편별: <code>YYYY년 M월 D일 주일   N주차  ·  절기</code> → 빈 줄 → 제목 → (2027년만) <code>부제</code> → 빈 줄 → <code>본문  창세기 1:26–2:3</code> → 빈 줄 → <code>주차 대주제</code>(49주차만) → <code>찬송 · 복음성가</code> → 빈 줄 → 설교 원고 구획 → 빈 줄 → <code>다음 주 설교 예고</code>. 인용은 최종본 그대로 <code>‘…’</code>(<code>“…”</code> 0건) · 삭제·취소선 표지 0건.</dd>
+          <dt class="tv-ban">하지 말 것</dt><dd><ul><li>라이브 첨부 교체(승인 없이)</li><li>성경 인용·신학적 판단 임의 변경</li><li>373편·156편 일괄 이전</li><li>추가 프롬프트 제출</li><li>성탄 추가 원고 삭제·이동</li><li>`meta.occasion`·`questions`·승인 값 임의 변경</li><li>최종본 양식(`‘…’` 인용·부제·구획 순서) 임의 변경</li><li>Lovable 에디터·체크포인트(`계속`/`마무리하기`) 임의 클릭</li></ul></dd>
+          <dt>파일 · 관리</dt><dd><code>03-sunday-sermon.md</code> · 1.0-active · 최종본 양식 12/25 반영 · 최근 시험 2026-12-23 · 장대은 목사님(승인) · 피클(실행)</dd>
         </dl></div>
       </details>
       <details class="man-row" id="tv-man-04">
         <summary class="tv-grid">
           <span class="tv-id">04</span>
           <span class="tv-name tv-one" title="80일 성경낭독">80일 성경낭독</span>
-          <span class="tv-summary tv-cut" title="80일 성경낭독 음원 80편이 일차 1~80에 중복·누락 없이, 올바른 크기·해시·길이·공개 범위로 교회 사이트에 올라 있는지 확인한다."><span class="tv-label">요약</span>80일 성경낭독 음원 80편이 일차 1~80에 중복·누락 없이, 올바른 크기·해시·길이·공개 범위로 교회 사이트에 올라 있는지 확인한다.</span>
+          <span class="tv-summary tv-cut" title="80일 성경낭독 음원 80편과 해설서 제2판(80일)이 일차 1~80에 중복·누락 없이, 최종본 양식·공개 범위를 지키는지 확인한다."><span class="tv-label">요약</span>80일 성경낭독 음원 80편과 해설서 제2판(80일)이 일차 1~80에 중복·누락 없이, 최종본 양식·공개 범위를 지키는지 확인한다.</span>
           <span class="tv-cycle tv-cut" title="수시(재제작·교체 시) · 사이트 재생은 매일(토·일·공휴일 휴일 안내)"><span class="tv-label">실행</span>수시(재제작) · 재생 매일</span>
           <span class="tv-risk tv-center"><span class="tv-label">위험도</span><span class="tv-badge" data-tone="high">높음</span></span>
           <span class="tv-tests"><span class="tv-label">검증</span><span class="tv-cells" role="img" aria-label="J04-1 일차 1~80 중복·누락 대조 · J04-2 파일 크기·해시 · J04-3 재생·길이 확인 · J04-4 음성 공개 범위 확인"><i data-test="unknown" title="C1 원본 일치 — 공통 검사(전 매뉴얼 공통)"></i><i data-test="unknown" title="C2 권한·금지 데이터 — 공통 검사(전 매뉴얼 공통)"></i><i data-test="skip" title="J04-1 일차 1~80 중복·누락 대조 — 미실시(인터뷰 후 표본 시험)"></i><i data-test="past" title="J04-2 파일 크기·해시 — 12/12 기록: 80/80 업로드·해시 일치 — 과거 실적 확인"></i><i data-test="past" title="J04-3 재생·길이 확인 — 12/12: 1·31·42·80일차 실재생 — 과거 확인"></i><i data-test="skip" title="J04-4 음성 공개 범위 확인 — 미실시"></i></span><span>과거 2 · 미실시 2</span></span>
@@ -2725,14 +2770,15 @@ details[open].man > summary{border-bottom:1px solid var(--fill)}
           <span class="tv-status tv-right"><span class="tv-badge" data-tone="active">v1.0-active</span></span>
         </summary>
         <div class="tv-body"><dl>
-          <dt>업무 요약</dt><dd>80일 성경낭독 음원 80편이 일차 1~80에 중복·누락 없이, 올바른 크기·해시·길이·공개 범위로 교회 사이트에 올라 있는지 확인한다.</dd>
+          <dt>업무 요약</dt><dd>80일 성경낭독 음원 80편과 해설서 제2판(80일)이 일차 1~80에 중복·누락 없이, 최종본 양식·공개 범위를 지키는지 확인한다.</dd>
           <dt>실행 방식</dt><dd>수시(재제작·교체 시) · 사이트 재생은 매일(토·일·공휴일 휴일 안내) · 없음(수동) · 성도 화면은 도서관교회 사이트가 담당</dd>
           <dt>검증 6</dt><dd><ul class="tv-checklist"><li><b>C1</b><span>원본 일치 — 입력 원본·버전·실행 ID가 일치</span><small data-result="unknown">공통</small></li><li><b>C2</b><span>권한·금지 데이터 — 권한·승인 유효, 비밀번호·토큰·개인 원문 0건</span><small data-result="unknown">공통</small></li><li><b>J04-1</b><span>일차 1~80 중복·누락 대조</span><small data-result="skip">미실시</small></li><li><b>J04-2</b><span>파일 크기·해시</span><small data-result="past">과거 확인</small></li><li><b>J04-3</b><span>재생·길이 확인</span><small data-result="past">과거 확인</small></li><li><b>J04-4</b><span>음성 공개 범위 확인</span><small data-result="skip">미실시</small></li></ul></dd>
           <dt>드라이런 · 시험</dt><dd><ul class="tv-results"><li><b>J04-1</b> <span>미실시(인터뷰 후 표본 시험)</span></li><li><b>J04-2</b> <span>12/12 기록: 80/80 업로드·해시 일치 — 과거 실적 확인</span></li><li><b>J04-3</b> <span>12/12: 1·31·42·80일차 실재생 — 과거 확인</span></li><li><b>J04-4</b> <span>미실시</span></li></ul></dd>
           <dt>§17 확인 2건</dt><dd><ol><li>음원 재제작 비용: Fish Audio `s3-pro-free` $0 조건이 유지되는지 재제작 때마다 확인한다(유료 전환 시 별도 승인).</li><li>표본 시험 미실시: J04-1(일차 1~80 중복·누락 대조)·J04-4(음성 공개 범위 확인) — 다음 교체·월간 점검 때 시험한다.</li></ol></dd>
+          <dt>해설서 제2판 양식 (2026-12-25 확정)</dt><dd>원본: <code>work/sermons-final-2027-2033/80일 성경읽기학교 해설서 제2판 (수정표시).hwp</code>(80일 전수 263쪽). 고정 순서: <code>NN일차 제목</code> → <code>본문</code>(한 칸 띄고) <code>1·2·3·4회 날짜</code> → 빈 줄 → <code>제목</code>(핵심 문장) → 빈 줄 → <code>오늘 만나는 하나님</code> → 빈 줄 → <code>핵심 키워드</code> → 빈 줄 → <code>본문 개요</code> → 빈 줄 → <code>맥락</code> → 빈 줄 → <code>해설</code> → 빈 줄 → <code>이 본문에서 만나는 하나님</code> → 빈 줄 → <code>나눔과 실천</code>(나눈 이유·하나님 묵상·질문·오늘의 실천). 항목 이름은 제2판 원문 표기 · 삭제·취소선 표지 0건.</dd>
           
-          <dt class="tv-ban">하지 말 것</dt><dd><ul><li>원본 음원 전체 복제·공개 다운로드</li><li>복제 목소리 재사용 범위 확대</li><li>유료 TTS 결제</li><li>2.26GB 다른 저장소 복제</li><li>학생/성도 자료를 시험 표본으로 쓰기</li></ul></dd>
-          <dt>파일 · 관리</dt><dd><code>04-80day-bible-reading.md</code> · 1.0-active · 최근 시험 2026-12-23 · 장대은 목사님(승인) · 피클(실행)</dd>
+          <dt class="tv-ban">하지 말 것</dt><dd><ul><li>원본 음원 전체 복제·공개 다운로드</li><li>복제 목소리 재사용 범위 확대</li><li>유료 TTS 결제</li><li>2.26GB 다른 저장소 복제</li><li>학생/성도 자료를 시험 표본으로 쓰기</li><li>해설서 고정 순서·줄 띄움 임의 변경</li><li>Lovable 에디터·체크포인트(`계속`/`마무리하기`) 임의 클릭</li></ul></dd>
+          <dt>파일 · 관리</dt><dd><code>04-80day-bible-reading.md</code> · 1.0-active · 해설서 제2판 기준 12/25 반영 · 최근 시험 2026-12-23 · 장대은 목사님(승인) · 피클(실행)</dd>
         </dl></div>
       </details>
       <details class="man-row" id="tv-man-05">
@@ -3251,7 +3297,7 @@ details[open].man > summary{border-bottom:1px solid var(--fill)}
       </div>
       </div>
     </section>
-    <p class="tv-foot">정식 등록부 <code>/workspace/manuals/registry.json</code> (2026-12-23 · v1.0-active) · 공통 검사 2개 + 업무별 4개 = 6칸 · 증거가 없으면 미검증 · 행을 누르면 §1~§17 요약이 열립니다.<br>패밀리 링크 결정 (M-10 · 2026-12-23): <b>anchorai.kr 제외 확정</b>(Phase 1 정정 대상) · <b>folia.kr 연결 유지 확정</b>(「트리비움 캠프 &amp; 세미나 공지」 — 행사 접수·신청).<br>이 페이지에는 매뉴얼 이름과 검증 항목만 있습니다 — 실제 학생·성도·재무 자료는 없습니다.</p>
+    <p class="tv-foot">정식 등록부 <code>/workspace/manuals/registry.json</code> (2026-12-23 · v1.0-active · 2026-12-25 최종본 양식 기준 반영) · 공통 검사 2개 + 업무별 4개 = 6칸 · 증거가 없으면 미검증 · 행을 누르면 §1~§17 요약이 열립니다.<br>패밀리 링크 결정 (M-10 · 2026-12-23): <b>anchorai.kr 제외 확정</b>(Phase 1 정정 대상) · <b>folia.kr 연결 유지 확정</b>(「트리비움 캠프 &amp; 세미나 공지」 — 행사 접수·신청).<br>이 페이지에는 매뉴얼 이름과 검증 항목만 있습니다 — 실제 학생·성도·재무 자료는 없습니다.</p>
   </div>
 </section>
 </div>
